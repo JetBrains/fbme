@@ -220,7 +220,7 @@ class STPrinter {
                 appendNewLine()
                 withIndent { appendStatementList(statement.body) }
                 appendIndent()
-                append("UNITL ")
+                append("UNTIL ")
                 appendExpression(statement.condition)
                 append(" END_REPEAT")
             }
